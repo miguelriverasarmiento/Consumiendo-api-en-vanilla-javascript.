@@ -40,9 +40,59 @@ body {
     transition: transform 0.2s;
 }
 
-.img-country {
+.img-product {
     width: 100px;
     height: auto;
     border-radius: 4px;
     margin-bottom: 10px;
+}
+
+/*-----product.html-------*/
+
+.div-product {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: left;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.img-one {
+    padding: 50px;
+}
+
+.p-div {
+    padding: 50px;
+}
+
+.pagination-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+  gap: 15px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.input-div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.button-search {
+    padding: 1px;
+    cursor: pointer;
 }

@@ -9,13 +9,22 @@
 <body>
     <div>
         <h1 class="title_one">Welcome to page</h1>
+        <div class="input-div">
+           
+        </div>
         <div class="list">
             <div class="userList">
                 <!-- User items will be dynamically inserted here -->
             </div>
         </div>
+        <div class="pagination-control">
+            <button id="prev" onclick="prevPage()">Prev</button>
+
+            <span id="page-info"></span>
+
+            <button id="next" onclick="nextPage()">Next</button>
+        </div>
     </div>
-    <div id="detalle"></div>
     <script src="app.js"></script>
 </body>
 </html>
